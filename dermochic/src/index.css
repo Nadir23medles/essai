@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom styles from original HTML */
+.hero-bg {
+  background-image: url('https://picsum.photos/1600/900');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.product-card {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-image {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.add-to-cart-btn {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover .add-to-cart-btn {
+  opacity: 1;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  z-index: 50;
+  min-width: 400px;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+.mobile-menu.open {
+  display: block;
+}
+
+/* Amélioration des boutons cliquables */
+.add-to-cart-btn button {
+  transition: all 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.add-to-cart-btn button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background-color: #059669 !important;
+}
+
+.add-to-cart-btn button:active {
+  transform: translateY(0) scale(0.98);
+  background-color: #047857 !important;
+}
+
+/* Tous les boutons cliquables */
+button, .cursor-pointer, a {
+  cursor: pointer !important;
+  user-select: none;
+  transition: all 0.2s ease;
+}
+
+button:hover, .cursor-pointer:hover, a:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+button:active, .cursor-pointer:active, a:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Effets pour les cartes */
+.product-card, .category-card, .brand-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover, .category-card:hover, .brand-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Boutons de navigation */
+.nav-link {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #059669 !important;
+  transform: translateY(-1px);
+}
+
+/* Boutons de promotion */
+.promotion-btn {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.promotion-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Boutons de devise */
+.currency-btn {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.currency-btn:hover {
+  background-color: #f3f4f6 !important;
+  transform: translateY(-1px);
+}
+
+/* Boutons de menu mobile */
+.mobile-btn {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.mobile-btn:hover {
+  background-color: #f3f4f6 !important;
+}
+
+/* Animation pour les notifications */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
